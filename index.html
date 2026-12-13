@@ -103,8 +103,8 @@ h2{font-weight:500;font-size:28px;color:var(--sage-d);text-align:center;margin:0
   const pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
   const maps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
   const plan = [
-    {t:'11:00', h:'Standesamtliche Trauung', p:'Standesamt Vaterstetten<br>Wendelsteinstraße 7, 85591 Vaterstetten', q:'Standesamt Vaterstetten, Wendelsteinstraße 7, 85591 Vaterstetten', c:'amt'},
-    {t:'<small>ca.</small>13:00', h:'Mittagessen', p:'Purfinger Haberer<br>Neufarner Straße 20, 85646 Purfing', q:'Purfinger Haberer, Neufarner Str. 20, 85646 Purfing', c:'wirt'},
+    {t:'11:00', h:'Standesamtliche Trauung', p:'Standesamt Vaterstetten<br>Wendelsteinstraße 7<br>85591 Vaterstetten', q:'Standesamt Vaterstetten, Wendelsteinstraße 7, 85591 Vaterstetten', c:'amt'},
+    {t:'<small>ca.</small>13:00', h:'Mittagessen', p:'Purfinger Haberer<br>Neufarner Straße 20<br>85646 Purfing', q:'Purfinger Haberer, Neufarner Str. 20, 85646 Purfing', c:'wirt'},
     {t:'später', h:'Ausklang', p:'Den Tag lassen wir gemütlich bei Hambückers in Neufarn ausklingen.'}
   ];
   document.getElementById('plan').innerHTML = plan.map(x =>
