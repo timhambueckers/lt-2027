@@ -105,7 +105,7 @@ h2{font-weight:500;font-size:28px;color:var(--sage-d);text-align:center;margin:0
   const plan = [
     {t:'11:00', h:'Standesamtliche Trauung', p:'Standesamt Vaterstetten<br>Wendelsteinstraße 7, 85591 Vaterstetten', q:'Standesamt Vaterstetten, Wendelsteinstraße 7, 85591 Vaterstetten', c:'amt'},
     {t:'<small>ca.</small>13:00', h:'Mittagessen', p:'Purfinger Haberer<br>Neufarner Straße 20, 85646 Purfing', q:'Purfinger Haberer, Neufarner Str. 20, 85646 Purfing', c:'wirt'},
-    {t:'später', h:'Ausklang', p:'bei Hambückers<br>Den Tag lassen wir gemütlich bei Hambückers in Neufarn ausklingen.'}
+    {t:'später', h:'Ausklang', p:'Den Tag lassen wir gemütlich bei Hambückers in Neufarn ausklingen.'}
   ];
   document.getElementById('plan').innerHTML = plan.map(x =>
     '<li class="' + (x.c||'') + '"><span class="t">' + x.t + (x.c==='wirt' ? '<span class="logo" role="img" aria-label="Logo Purfinger Haberer"></span>' : x.c==='amt' ? '<span class="rings" role="img" aria-label="Zwei Eheringe"></span>' : '') + '</span><div><h3>' + x.h + '</h3><p>' + x.p + '</p>' +
