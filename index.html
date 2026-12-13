@@ -101,7 +101,7 @@ h2{font-weight:500;font-size:28px;color:var(--sage-d);text-align:center;margin:0
 <script>
 {
   const pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
-  const maps = q => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(q);
+  const maps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
   const plan = [
     {t:'11:00', h:'Standesamtliche Trauung', p:'Standesamt Vaterstetten<br>Wendelsteinstraße 7, 85591 Vaterstetten', q:'Standesamt Vaterstetten, Wendelsteinstraße 7, 85591 Vaterstetten', c:'amt'},
     {t:'<small>ca.</small>13:00', h:'Mittagessen', p:'Purfinger Haberer<br>Neufarner Straße 20, 85646 Purfing', q:'Purfinger Haberer, Neufarner Str. 20, 85646 Purfing', c:'wirt'},
@@ -109,7 +109,7 @@ h2{font-weight:500;font-size:28px;color:var(--sage-d);text-align:center;margin:0
   ];
   document.getElementById('plan').innerHTML = plan.map(x =>
     '<li class="' + (x.c||'') + '"><span class="t">' + x.t + (x.c==='wirt' ? '<span class="logo" role="img" aria-label="Logo Purfinger Haberer"></span>' : x.c==='amt' ? '<span class="rings" role="img" aria-label="Zwei Eheringe"></span>' : '') + '</span><div><h3>' + x.h + '</h3><p>' + x.p + '</p>' +
-    (x.q ? '<a class="btn" href="' + maps(x.q) + '" target="_blank" rel="noopener">' + pin + 'Route planen</a>' : '') +
+    (x.q ? '<a class="btn" href="' + maps(x.q) + '" target="_blank" rel="noopener">' + pin + 'Standort</a>' : '') +
     '</div></li>').join('');
 }
 </script>
